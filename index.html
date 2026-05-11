@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BizTrack – Privacy Policy</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f9fafb; color: #333; line-height: 1.7; }
+    header { background: #1b5e20; color: #fff; padding: 40px 24px 32px; text-align: center; }
+    header h1 { font-size: 2rem; font-weight: 700; margin-bottom: 6px; }
+    header p { font-size: 0.95rem; color: #a5d6a7; }
+    main { max-width: 760px; margin: 40px auto; padding: 0 24px 60px; }
+    .card { background: #fff; border-radius: 12px; padding: 28px 32px; margin-bottom: 20px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+    h2 { font-size: 1.15rem; font-weight: 700; color: #1b5e20; margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+    p { font-size: 0.95rem; color: #555; margin-bottom: 10px; }
+    ul { padding-left: 20px; margin-bottom: 10px; }
+    ul li { font-size: 0.95rem; color: #555; margin-bottom: 6px; }
+    .highlight { background: #e8f5e9; border-left: 4px solid #2e7d32; padding: 14px 18px; border-radius: 6px; margin-bottom: 10px; font-size: 0.95rem; color: #2e7d32; font-weight: 600; }
+    .contact-box { background: #1b5e20; color: #fff; border-radius: 12px; padding: 28px 32px; text-align: center; margin-top: 32px; }
+    .contact-box h2 { color: #fff; justify-content: center; }
+    .contact-box p { color: #a5d6a7; }
+    .contact-box a { color: #fff; font-weight: 700; text-decoration: none; }
+    .badge { display: inline-block; background: #e8f5e9; color: #2e7d32; font-size: 0.8rem; font-weight: 700; padding: 3px 10px; border-radius: 20px; margin-left: 8px; vertical-align: middle; }
+    footer { text-align: center; color: #aaa; font-size: 0.85rem; padding-bottom: 40px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>📊 BizTrack</h1>
+  <p>Privacy Policy &nbsp;·&nbsp; Last updated: May 2026</p>
+</header>
+
+<main>
+
+  <div class="highlight">
+    BizTrack is committed to protecting your privacy. We do not sell, share, or rent your personal data to any third party.
+  </div>
+
+  <div class="card">
+    <h2>🏢 About BizTrack</h2>
+    <p>BizTrack is a smart business management app designed for small businesses, farms, restaurants, and shops. It helps owners and staff track income, expenses, inventory, and daily activities.</p>
+    <p>Developer: <strong>Radhika Bachina</strong><br/>Contact: <strong>radhikabachina@gmail.com</strong></p>
+  </div>
+
+  <div class="card">
+    <h2>📋 Information We Collect</h2>
+    <p>We collect only the information necessary to provide BizTrack's features:</p>
+    <ul>
+      <li><strong>Account Information:</strong> Email address and password (encrypted) for authentication</li>
+      <li><strong>Business Data:</strong> Business name, currency preference, language preference</li>
+      <li><strong>Transaction Data:</strong> Income, expense, funds in/out records you enter</li>
+      <li><strong>Activity Data:</strong> Daily farm/business activity logs you record</li>
+      <li><strong>Inventory Data:</strong> Category names, stock quantities you manage</li>
+      <li><strong>Staff Data:</strong> Staff member names added by business owner</li>
+      <li><strong>Voice Input:</strong> Processed temporarily to convert speech to text (not stored)</li>
+      <li><strong>Bill Images:</strong> Processed temporarily for scanning (not stored)</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>🔒 How We Use Your Information</h2>
+    <p>Your data is used exclusively to provide BizTrack's services:</p>
+    <ul>
+      <li>Display your business transactions and reports</li>
+      <li>Calculate income, expenses, and profit summaries</li>
+      <li>Manage inventory and stock levels</li>
+      <li>Enable staff members to log transactions under your business</li>
+      <li>Generate and email reports to your registered email</li>
+      <li>Send low stock notifications</li>
+    </ul>
+    <p><strong>We never use your data for advertising, profiling, or any purpose beyond the app's core functionality.</strong></p>
+  </div>
+
+  <div class="card">
+    <h2>☁️ Data Storage & Security</h2>
+    <p>Your data is securely stored using <strong>Supabase</strong> (PostgreSQL database hosted on AWS in Singapore region).</p>
+    <ul>
+      <li>All data is encrypted in transit using HTTPS/TLS</li>
+      <li>Passwords are encrypted and never stored in plain text</li>
+      <li>Row-level security ensures each business can only access their own data</li>
+      <li>Staff members can only access data within their assigned business</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>🤖 AI Features (Voice & Bill Scan)</h2>
+    <p>BizTrack uses AI services to power voice input and bill scanning:</p>
+    <ul>
+      <li><strong>Voice Input:</strong> Audio is sent to OpenAI Whisper API for transcription. Audio is processed in real-time and not stored by us or OpenAI beyond the API call.</li>
+      <li><strong>Bill Scanning:</strong> Bill images are sent to Anthropic Claude API for text extraction. Images are processed in real-time and not stored.</li>
+      <li>Both services are used solely to fill in transaction details — the extracted data is stored only in your BizTrack account.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>👥 Staff & Multi-User Access</h2>
+    <p>When a business owner invites staff:</p>
+    <ul>
+      <li>Staff can only view and add transactions within the owner's business</li>
+      <li>Staff cannot access owner's financial summaries or dashboard (unless permitted)</li>
+      <li>Inventory access for staff is controlled by the owner</li>
+      <li>The owner can remove staff access at any time</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>📤 Data Sharing</h2>
+    <p>We do <strong>not</strong> sell, trade, or share your personal data with third parties, except:</p>
+    <ul>
+      <li><strong>Supabase:</strong> Database hosting provider (data processor)</li>
+      <li><strong>OpenAI:</strong> Voice transcription (temporary, not stored)</li>
+      <li><strong>Anthropic:</strong> Bill scanning and AI parsing (temporary, not stored)</li>
+      <li><strong>Legal requirements:</strong> If required by law or court order</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>🌍 International Users</h2>
+    <p>BizTrack is available in 17 languages and used worldwide. Your data is stored in Supabase's Singapore region (AWS ap-southeast-1). By using BizTrack, you consent to your data being stored in this region.</p>
+  </div>
+
+  <div class="card">
+    <h2>🗑️ Data Deletion & Account Removal</h2>
+    <p>You have full control over your data:</p>
+    <ul>
+      <li>You can delete individual transactions from the app at any time</li>
+      <li>To delete your entire account and all associated data, contact us at <strong>radhikabachina@gmail.com</strong></li>
+      <li>Upon account deletion, all your business data, transactions, and staff records will be permanently removed within 30 days</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>👶 Children's Privacy</h2>
+    <p>BizTrack is designed for business use and is not intended for children under 13 years of age. We do not knowingly collect personal information from children under 13.</p>
+  </div>
+
+  <div class="card">
+    <h2>🔄 Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. We will notify users of significant changes through the app. Continued use of BizTrack after changes constitutes acceptance of the updated policy.</p>
+    <p>This policy was last updated in <strong>May 2026</strong>.</p>
+  </div>
+
+  <div class="contact-box">
+    <h2>📧 Contact Us</h2>
+    <p style="margin-top: 8px;">For privacy concerns, data deletion requests, or any questions:</p>
+    <p style="margin-top: 12px; font-size: 1.1rem;">
+      <a href="mailto:radhikabachina@gmail.com">radhikabachina@gmail.com</a>
+    </p>
+    <p style="margin-top: 8px;">We respond within 2 business days.</p>
+  </div>
+
+</main>
+
+<footer>
+  <p>© 2026 BizTrack · All rights reserved</p>
+</footer>
+
+</body>
+</html>
