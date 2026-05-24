@@ -1,2 +1,2 @@
-# biztrack-privacy
-Privacy Policy for BizTrack - Smart Business Manager App
+# Eezotraq
+Privacy Policy for Eezotraq - Smart Business Manager App
